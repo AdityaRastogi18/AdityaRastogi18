@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I’m Aditya.
 
-<!--
-**AdityaRastogi18/AdityaRastogi18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a full-stack developer based in Delhi, India. I build web applications, responsive interfaces, and backend systems that are designed to work reliably in production.
 
-Here are some ideas to get you started:
+## What I build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- React and Next.js applications with thoughtful, responsive interfaces
+- Node.js APIs, authentication and role-based access controls
+- Document generation and workflow automation
+- Custom Shopify storefronts and web performance improvements
+
+## Tools I work with
+
+React · Next.js · TypeScript · Node.js · Express · MongoDB · REST APIs · AWS · Shopify
+
+## Let’s connect
+
+Open to freelance projects and collaborations. [LinkedIn](https://www.linkedin.com/in/aditya-rastogi880/)
